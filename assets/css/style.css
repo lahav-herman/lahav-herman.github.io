@@ -310,6 +310,17 @@ main {
   }
 }
 
+.notfound-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-mark.notfound-mark {
+  max-width: 620px;
+  aspect-ratio: 644 / 520;
+}
+
 .mark-hit-zone {
   position: absolute;
   top: 0;
@@ -574,6 +585,10 @@ main {
     order: -1;
     max-width: 320px;
     margin: 0;
+  }
+
+  .hero-mark.notfound-mark {
+    max-width: 420px;
   }
 }
 

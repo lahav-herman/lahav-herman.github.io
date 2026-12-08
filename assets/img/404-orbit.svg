@@ -1,0 +1,56 @@
+<svg viewBox="0 10 644 520" xmlns="http://www.w3.org/2000/svg">
+  <!-- background orbit paths for the hollow planets: true ellipses with the
+       star at one focus (220,310), so each has a near side and a far side,
+       not centered on itself like a circle would be -->
+  <ellipse cx="216.27" cy="331.17" rx="56.5" ry="52.25" transform="rotate(100 216.27 331.17)"
+           fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+  <ellipse cx="240" cy="275.36" rx="110" ry="102.47" transform="rotate(-60 240 275.36)"
+           fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+  <ellipse cx="168.32" cy="328.81" rx="150" ry="139.55" transform="rotate(160 168.32 328.81)"
+           fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+
+  <circle cx="220" cy="310" r="160" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.4"
+          stroke-dasharray="818" stroke-dashoffset="54" stroke-linecap="round"/>
+  <circle cx="220" cy="310" r="100" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="1.2"
+          stroke-dasharray="4 5"/>
+  <circle cx="220" cy="310" r="3" fill="#f2f2f2"/>
+
+  <!-- gravity-assist trail: the recent path of the escaping planet, not a full
+       orbit — dashed, not a gradient: the dashes grow denser toward the planet -->
+  <path d="M 234.63 356.79 C 252.08 361.03 272.88 361.24 295.79 357.41"
+        fill="none" stroke="#f2f2f2" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="1 7" stroke-linecap="round"/>
+  <path d="M 295.79 357.41 C 318.69 353.58 343.69 345.72 369.29 334.29"
+        fill="none" stroke="#f2f2f2" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <path d="M 369.29 334.29 C 394.88 322.86 421.06 307.86 446.26 290.21"
+        fill="none" stroke="#f2f2f2" stroke-opacity="0.5" stroke-width="1.6" stroke-dasharray="3 5" stroke-linecap="round"/>
+  <path d="M 446.26 290.21 C 465.16 276.97 483.51 262.24 500.67 246.52"
+        fill="none" stroke="#f2f2f2" stroke-opacity="0.5" stroke-width="1.9" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <path d="M 500.67 246.52 C 517.84 230.80 533.83 214.09 548.10 196.97"
+        fill="none" stroke="#f2f2f2" stroke-opacity="0.5" stroke-width="2.2" stroke-dasharray="7 2.5" stroke-linecap="round"/>
+
+  <text x="220" y="323" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, 'SF Mono', Menlo, monospace"
+        font-size="92" letter-spacing="2" fill="#f2f2f2">404</text>
+
+  <!-- a planet riding each ring and each ellipse -->
+  <circle cx="165.28" cy="159.65" r="4" fill="none" stroke="#f2f2f2" stroke-width="1.3"/>
+  <circle cx="121.52" cy="292.64" r="3.5" fill="none" stroke="#f2f2f2" stroke-width="1.3"/>
+
+  <circle cx="175.68" cy="367.97" r="5" fill="none" stroke="#f2f2f2" stroke-width="1.3"/>
+  <circle cx="148.00" cy="332.24" r="6" fill="none" stroke="#f2f2f2" stroke-width="1.3"/>
+  <circle cx="91.02" cy="452.40" r="4.5" fill="none" stroke="#f2f2f2" stroke-width="1.3"/>
+
+  <!-- the one full planet mid gravity-assist, long gone past the system's edge -->
+  <circle cx="548.10" cy="196.97" r="12" fill="#f2f2f2"/>
+
+  <!-- and beyond it, fading to nothing — the same planet a moment later,
+       a moment after that, and then nothing at all -->
+  <circle cx="585.30" cy="144.94" r="8" fill="none" stroke="#f2f2f2" stroke-opacity="0.35" stroke-width="1.4"/>
+  <circle cx="609.74" cy="93.97" r="5.5" fill="none" stroke="#f2f2f2" stroke-opacity="0.18" stroke-width="1.2"/>
+  <circle cx="619.75" cy="33.64" r="3.5" fill="none" stroke="#f2f2f2" stroke-opacity="0.08" stroke-width="1"/>
+
+  <circle cx="78" cy="198" r="2" fill="#5a5a5a"/>
+  <circle cx="388" cy="510" r="2" fill="#5a5a5a"/>
+  <circle cx="50" cy="360" r="1.6" fill="#5a5a5a"/>
+  <circle cx="560" cy="430" r="1.6" fill="#5a5a5a"/>
+  <circle cx="300" cy="60" r="1.4" fill="#5a5a5a"/>
+</svg>

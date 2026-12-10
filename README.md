@@ -21,3 +21,6 @@ files there and re-copy them here if the mark changes.
 
 Adding a new in-browser app: one folder in `apps/`, one card under the "Web Apps" section
 of `index.html`.
+
+
+In the nav bar the highlighted items are in the same page, thats why in 404.html nothing is highlighted, and in /index.html 3 are highlighted

@@ -19,6 +19,19 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           fail: false
+          # --root-dir lets lychee resolve root-relative links like "/index.html"
+          # (used by 404.html, which GitHub Pages serves at any path).
+          # The rest matches the action's default arguments.
+          args: >-
+            --root-dir ${{ github.workspace }}
+            --verbose
+            --no-progress
+            './**/*.md'
+            './**/*.html'
+            './**/*.rst'
+            './**/*.json'
+            './**/*.css'
+            './**/*.js'
 
       - name: Create Issue From File
         if: steps.lychee.outputs.exit_code != 0

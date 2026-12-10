@@ -62,7 +62,7 @@
     <section class="section" id="projects">
       <div class="section-head">
         <h2>Projects</h2>
-        <span class="index">01 — 03</span>
+        <span class="index">01 - 03</span>
       </div>
 
       <article class="project" id="hex-codec">
@@ -78,14 +78,14 @@
         </p>
         <p>
           Beyond plain encode/decode, it supports an optional <strong>secret key</strong> that
-          shifts the encoding and a <strong>noise</strong> parameter that pads the output —
+          shifts the encoding and a <strong>noise</strong> parameter that pads the output -
           enough to make the result non-trivial to reverse without the tool, without pretending
           to be real cryptography.
         </p>
 
         <table class="info-table">
           <tr><th>Language</th><td>Python 3</td></tr>
-          <tr><th>Dependencies</th><td>None — standard library only (<code>argparse</code>)</td></tr>
+          <tr><th>Dependencies</th><td>None - standard library only (<code>argparse</code>)</td></tr>
           <tr><th>Interface</th><td>Command-line, file or terminal input/output</td></tr>
           <tr><th>Source</th><td><a href="https://github.com/lahav-herman/custom-dexdec-encoding" target="_blank" rel="noopener">github.com/lahav-herman/custom-dexdec-encoding</a></td></tr>
         </table>
@@ -116,14 +116,14 @@ python main.py -d -rf encoded.txt -s mysecret -of decoded.txt</code></pre>
         <p class="project-tag">A terminal dashboard for keeping an eye on a Raspberry Pi.</p>
 
         <div class="callout">
-          In development — no public source yet. This section will fill in as the project
+          In development - no public source yet. This section will fill in as the project
           takes shape.
         </div>
 
         <p>
           The plan: a lightweight terminal UI that runs on the Pi itself (over SSH or on an
-          attached display) and shows live system vitals at a glance — CPU load, memory usage,
-          temperature, disk space, and network activity — without needing a browser or a
+          attached display) and shows live system vitals at a glance - CPU load, memory usage,
+          temperature, disk space, and network activity - without needing a browser or a
           monitoring stack.
         </p>
 
@@ -141,17 +141,17 @@ python main.py -d -rf encoded.txt -s mysecret -of decoded.txt</code></pre>
 
         <p>
           Chains together a sequence of recon tools into a single run: subdomain discovery,
-          DNS resolution, web probing, crawling, and vulnerability template scanning —
+          DNS resolution, web probing, crawling, and vulnerability template scanning -
           against one target domain, with no manual steps in between.
         </p>
 
         <p>Given a domain, the pipeline runs, in order:</p>
         <ol>
-          <li><strong>subfinder</strong> — enumerate subdomains</li>
-          <li><strong>dnsx</strong> — resolve which hosts are live</li>
-          <li><strong>httpx</strong> — probe for web servers (ports 80, 443, 8080)</li>
-          <li><strong>katana</strong> — crawl discovered hosts (depth 5)</li>
-          <li><strong>nuclei</strong> — scan for known vulnerabilities (low through critical severity)</li>
+          <li><strong>subfinder</strong> - enumerate subdomains</li>
+          <li><strong>dnsx</strong> - resolve which hosts are live</li>
+          <li><strong>httpx</strong> - probe for web servers (ports 80, 443, 8080)</li>
+          <li><strong>katana</strong> - crawl discovered hosts (depth 5)</li>
+          <li><strong>nuclei</strong> - scan for known vulnerabilities (low through critical severity)</li>
         </ol>
         <p>
           Each stage logs its own output and is checked for a non-empty result before the next
@@ -170,7 +170,7 @@ python main.py -d -rf encoded.txt -s mysecret -of decoded.txt</code></pre>
 # then runs the full pipeline and logs each stage to &lt;domain&gt;_BB/</code></pre>
 
         <div class="callout">
-          This is a personal automation script, not a polished product — straight from the
+          This is a personal automation script, not a polished product - straight from the
           project's own README: "has requirements but I don't remember them so use at your own
           risk / read the code." The five tools above need to be installed separately; the
           script doesn't bundle or check for them.
@@ -181,11 +181,11 @@ python main.py -d -rf encoded.txt -s mysecret -of decoded.txt</code></pre>
     <section class="section" id="apps">
       <div class="section-head">
         <h2>Web Apps</h2>
-        <span class="index">—</span>
+        <span class="index">-</span>
       </div>
-      <p class="section-note">Small tools built directly in HTML/CSS/JS and hosted live on this site — try them right in the browser.</p>
+      <p class="section-note">Small tools built directly in HTML/CSS/JS and hosted live on this site - try them right in the browser.</p>
 
-      <div class="callout">No web apps live right now — new ones will show up here.</div>
+      <div class="callout">No web apps live right now - new ones will show up here.</div>
     </section>
   </main>
 

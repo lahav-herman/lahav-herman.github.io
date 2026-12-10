@@ -1,4 +1,4 @@
-/* lahav-herman.github.io — shared site styles
+/* lahav-herman.github.io - shared site styles
    Monochrome, line-diagram aesthetic: thin white strokes on black,
    uppercase wide-tracked headings, orbit/node motifs. */
 
@@ -268,7 +268,7 @@ main {
   filter: brightness(1);
 }
 
-/* Focused (front) word — LAHAV by default, HERMAN when swapped — opens the
+/* Focused (front) word - LAHAV by default, HERMAN when swapped - opens the
    zoom view on click, so it can be looked at / read up close. */
 .hero-mark:not(.swapped) .mark-lahav,
 .hero-mark.swapped .mark-herman {

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Art - Lahav Herman</title>
+  <meta name="description" content="Artwork by Lahav Herman, as posted to Pinterest and Instagram." />
+  <link rel="preconnect" href="https://widgets.pinterest.com" />
+  <link rel="stylesheet" href="art.css" />
+</head>
+<body>
+  <header class="art-header">
+    <h1>Art</h1>
+    <!-- Searching a tag (e.g. "black", "abstract", "digital") filters to pieces with that tag. -->
+    <input id="search" type="search" placeholder="Search" list="tag-list" autocomplete="off" aria-label="Search artwork by title, description, color, style or type" />
+    <datalist id="tag-list"></datalist>
+    <span id="count" class="count"></span>
+  </header>
+
+  <main id="gallery" class="gallery" aria-live="polite"></main>
+
+  <p id="empty" class="empty" hidden>No artwork matches that search.</p>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <img alt="" />
+  </div>
+
+  <script src="art.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "id": "1",
+  "title": "Skateboard",
+  "image": "images/skateboard.png",
+  "date": "2026-12-01",
+  "description": "ERROR FETCHING DESCRIPTION",
+  "pinterest": "https://www.pinterest.com/pin/1118018676282716647/",
+  "instagram": "https://www.instagram.com/p/DghDlgCi3PC/",
+  "tags": {
+    "color": ["black", "white"],
+    "tags": ["skateboard","line art", "minimal","minimalistic","sketch"],
+    "type": ["profile picture"]
+  }
+}

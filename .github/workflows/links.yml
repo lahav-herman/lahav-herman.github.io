@@ -16,7 +16,7 @@ jobs:
 
       - name: Link Checker
         id: lychee
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@v5
         with:
           fail: false
           # --root-dir lets lychee resolve root-relative links like "/index.html"

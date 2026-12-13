@@ -1,5 +1,7 @@
 # lahav-herman.github.io
 
+[![Links](https://github.com/lahav-herman/lahav-herman.github.io/actions/workflows/links.yml/badge.svg)](https://github.com/lahav-herman/lahav-herman.github.io/actions/workflows/links.yml)
+
 My GitHub Pages portfolio - plain HTML/CSS/JS, no build step.
 
 ## Folder map
